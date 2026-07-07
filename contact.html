@@ -45,11 +45,11 @@
       </p>
 
       <!--
-        TODO: sign up free at formspree.io, create a form, and replace
-        YOUR_FORM_ID below with the ID it gives you (looks like a short
-        alphanumeric code in a URL like https://formspree.io/f/abcdwxyz).
+        No backend/third party: on submit, script.js builds a mailto: link
+        from these fields and opens the visitor's own email client with
+        everything pre-filled, addressed to liewthesavage@gmail.com.
       -->
-      <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <form class="contact-form" id="contact-form">
         <div class="form-field">
           <label for="name">Name</label>
           <input type="text" id="name" name="name" required>
@@ -67,6 +67,7 @@
 
         <button type="submit" class="btn btn-primary">Send Message</button>
       </form>
+      <p class="contact-note">Clicking send opens your own email app with this pre-filled, addressed to me.</p>
     </section>
   </main>
 

@@ -10,3 +10,23 @@ if (navToggle && navLinks) {
     navToggle.setAttribute('aria-expanded', isOpen);
   });
 }
+
+// Contact form: no backend, so build a mailto: link from the fields
+// and hand off to the visitor's own email client.
+const contactForm = document.getElementById('contact-form');
+
+if (contactForm) {
+  contactForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+
+    const name = contactForm.name.value.trim();
+    const email = contactForm.email.value.trim();
+    const message = contactForm.message.value.trim();
+
+    const subject = `Portfolio contact from ${name}`;
+    const body = `${message}\n\nFrom: ${name} (${email})`;
+
+    window.location.href =
+      `mailto:liewthesavage@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  });
+}
