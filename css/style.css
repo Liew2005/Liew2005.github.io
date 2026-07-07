@@ -287,6 +287,25 @@ main {
   margin-top: auto;
 }
 
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: auto;
+}
+
+.project-links .btn-small {
+  margin-top: 0;
+}
+
+.project-status {
+  margin-top: auto;
+  align-self: flex-start;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
 /* ---------- Contact ---------- */
 .contact-content {
   max-width: 560px;
