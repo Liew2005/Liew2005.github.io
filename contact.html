@@ -35,22 +35,28 @@
       </p>
 
       <!--
-        Day 5 TODO: replace this with a real Formspree form once you've
-        created a free account at formspree.io. Example:
-
-        <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        TODO: sign up free at formspree.io, create a form, and replace
+        YOUR_FORM_ID below with the ID it gives you (looks like a short
+        alphanumeric code in a URL like https://formspree.io/f/abcdwxyz).
+      -->
+      <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-field">
           <label for="name">Name</label>
           <input type="text" id="name" name="name" required>
+        </div>
 
+        <div class="form-field">
           <label for="email">Email</label>
           <input type="email" id="email" name="email" required>
+        </div>
 
+        <div class="form-field">
           <label for="message">Message</label>
-          <textarea id="message" name="message" required></textarea>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
 
-          <button type="submit" class="btn btn-primary">Send</button>
-        </form>
-      -->
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
     </section>
   </main>
 
