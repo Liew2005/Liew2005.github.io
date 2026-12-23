@@ -3,112 +3,106 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects — Liew Yu Yuan</title>
-  <meta name="description" content="Projects by Liew Yu Yuan — web, data, and IoT work.">
+  <title>Liew Yu Yuan — Work</title>
+  <meta name="description" content="Selected projects by Liew Yu Yuan — freelance client work, personal builds, and academic projects.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
-
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Projects — Liew Yu Yuan">
-  <meta property="og:description" content="Projects by Liew Yu Yuan — web, data, and IoT work.">
-  <meta property="og:url" content="https://liew2005.github.io/projects.html">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Projects — Liew Yu Yuan">
-  <meta name="twitter:description" content="Projects by Liew Yu Yuan — web, data, and IoT work.">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <header>
-    <nav class="navbar">
-      <a href="index.html" class="logo">Liew Yu Yuan</a>
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html" aria-current="page">Projects</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<div class="nav">
+  <a href="index.html" class="brand">LIEW YU YUAN</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 4H14M2 8H14M2 12H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+  </button>
+  <div class="nav-links" id="navLinks">
+    <a class="navlink" href="index.html">Home</a>
+    <a class="navlink" href="about.html">About</a>
+    <a class="navlink-active" href="projects.html" aria-current="page">Work</a>
+    <a class="navlink" href="visual.html">Photo &amp; Video</a>
+    <a class="navlink" href="contact.html">Contact</a>
+  </div>
+</div>
 
-  <main id="main">
-    <section class="page-header">
-      <h1>Projects</h1>
-    </section>
-
-    <!--
-      TODO: For the cards still marked "Link coming soon" —
-      1. Replace the <span class="project-status"> with:
-         <a href="YOUR_URL" class="btn btn-small" target="_blank" rel="noopener">View Project →</a>
-      2. Fill in any remaining bracketed [placeholders].
-      3. Add an <img> once you have a screenshot.
-    -->
-    <section class="project-grid">
-
-      <article class="project-card">
-        <h2>MIFFest — Website &amp; WooCommerce</h2>
-        <p>Ongoing freelance work building and maintaining the MIFFest site: WordPress theme customization, WooCommerce store setup, and a custom plugin.</p>
-        <p class="project-tech">WordPress · WooCommerce · PHP</p>
-        <a href="https://www.miffest.com.my/" class="btn btn-small" target="_blank" rel="noopener">View Live Site →</a>
-      </article>
-
-      <article class="project-card">
-        <h2>Bimage Consulting — Website</h2>
-        <p>Freelance website design and implementation for Bimage Consulting, hand-coded with custom HTML and CSS, including a dedicated Training Center page.</p>
-        <p class="project-tech">HTML · CSS</p>
-        <div class="project-links">
-          <a href="https://bimageconsulting.com.my/" class="btn btn-small" target="_blank" rel="noopener">View Live Site →</a>
-          <a href="https://bimageconsulting.com.my/bimage-training-center/" class="btn btn-small" target="_blank" rel="noopener">Training Center →</a>
-        </div>
-      </article>
-
-      <article class="project-card">
-        <h2>Custom WordPress Plugin</h2>
-        <p>A plugin built for MIFFest to handle [describe what it does — e.g. ticketing, custom shortcodes, automation].</p>
-        <p class="project-tech">PHP · WordPress Plugin API</p>
-        <span class="project-status">Link coming soon</span>
-      </article>
-
-      <article class="project-card">
-        <h2>IMSE Gantt / AON Visualizer</h2>
-        <p>A tool to visualize project schedules using Gantt charts and Activity-on-Node (AON) diagrams for an Industrial &amp; Management Systems Engineering course.</p>
-        <p class="project-tech">[fill in tech stack]</p>
-        <span class="project-status">Link coming soon</span>
-      </article>
-
-      <article class="project-card">
-        <h2>Data Management — SAS Project</h2>
-        <p>A university data management/analytics project using SAS, covering [briefly describe the dataset/goal/outcome].</p>
-        <p class="project-tech">SAS</p>
-        <span class="project-status">Link coming soon</span>
-      </article>
-
-      <article class="project-card">
-        <h2>Classroom Booking App</h2>
-        <p>A classroom booking app built with Flutter and Supabase, letting users view availability and reserve rooms.</p>
-        <p class="project-tech">Flutter · Supabase</p>
-        <span class="project-status">Link coming soon</span>
-      </article>
-
-      <article class="project-card">
-        <h2>ESP32 Hydroponics</h2>
-        <p>An IoT hydroponics monitoring/control setup using an ESP32 — sensors for [pH/water level/nutrients], with [logging/automation feature].</p>
-        <p class="project-tech">ESP32 · Arduino · IoT</p>
-        <span class="project-status">Link coming soon</span>
-      </article>
-
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 Liew Yu Yuan. Built from scratch with HTML, CSS &amp; JS.</p>
-    <div class="socials">
-      <a href="mailto:liewthesavage@gmail.com">Email</a>
-      <a href="https://github.com/Liew2005" target="_blank" rel="noopener">GitHub</a>
+<main id="main">
+  <section class="section">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px">
+      <div>
+        <p class="eyebrow">Selected Work</p>
+        <h1 style="font-size:36px">Projects</h1>
+      </div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap" data-pills>
+        <button class="pill pill-active" data-category="All">All</button>
+        <button class="pill" data-category="Freelance">Freelance</button>
+        <button class="pill" data-category="Personal">Personal</button>
+        <button class="pill" data-category="Academic">Academic</button>
+      </div>
     </div>
-  </footer>
+    <div class="grid3">
+      <div class="card" style="display:flex;flex-direction:column;gap:14px" data-project data-category="Freelance">
+        <h3 style="font-size:17px;line-height:1.3">MIFFest — Site &amp; Ticketing</h3>
+        <p style="font-size:14px;line-height:1.6;color:var(--muted)">A custom WordPress plugin, Etix ticketing integration and WooCommerce pass products for a 9-day film festival.</p>
+        <p class="tag">WordPress · WooCommerce · PHP</p>
+        <p style="font-size:13px;color:var(--accent);margin-top:auto">Case study</p>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:14px" data-project data-category="Freelance">
+        <h3 style="font-size:17px;line-height:1.3">Bimage Consulting — Website</h3>
+        <p style="font-size:14px;line-height:1.6;color:var(--muted)">Hand-coded HTML/CSS site including a chairman announcement page and an OpenSpace product landing page.</p>
+        <p class="tag">HTML · CSS · OptimizePress</p>
+        <p style="font-size:13px;color:var(--accent);margin-top:auto">Case study</p>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:14px" data-project data-category="Freelance">
+        <h3 style="font-size:17px;line-height:1.3">Bimage Academy — Certification Pages</h3>
+        <p style="font-size:14px;line-height:1.6;color:var(--muted)">Certiport, Autodesk ACU and Adobe certification pages built with scoped CSS in Divi.</p>
+        <p class="tag">WordPress · Divi</p>
+        <p style="font-size:13px;color:var(--accent);margin-top:auto">Case study</p>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:14px" data-project data-category="Personal">
+        <h3 style="font-size:17px;line-height:1.3">Borneolink</h3>
+        <p style="font-size:14px;line-height:1.6;color:var(--muted)">Full-stack car rental management system for a family business — bookings, digital waivers, deposits, invoicing.</p>
+        <p class="tag">React · Cloudflare Workers · D1</p>
+        <p style="font-size:13px;color:var(--accent);margin-top:auto">Case study</p>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:14px" data-project data-category="Personal">
+        <h3 style="font-size:17px;line-height:1.3">Cukup</h3>
+        <p style="font-size:14px;line-height:1.6;color:var(--muted)">A receipt-scanning spending companion with bill-splitting and automatic savings sweeps.</p>
+        <p class="tag">Flutter · Cloudflare · Gemini</p>
+        <p style="font-size:13px;color:var(--accent);margin-top:auto">View code</p>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:14px" data-project data-category="Personal">
+        <h3 style="font-size:17px;line-height:1.3">Reimbo</h3>
+        <p style="font-size:14px;line-height:1.6;color:var(--muted)">A car expense tracker that turns receipts into a ready-to-submit company claim report.</p>
+        <p class="tag">Cloudflare · 2FA</p>
+        <p style="font-size:13px;color:var(--accent);margin-top:auto">Case study</p>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:14px" data-project data-category="Academic">
+        <h3 style="font-size:17px;line-height:1.3">LinguaLeap</h3>
+        <p style="font-size:14px;line-height:1.6;color:var(--muted)">A Duolingo-inspired language learning platform, built with a 3-person team for a university module.</p>
+        <p class="tag">ASP.NET Core · EF Core</p>
+        <p style="font-size:13px;color:var(--accent);margin-top:auto">In progress</p>
+      </div>
+      <div class="card" style="display:flex;flex-direction:column;gap:14px" data-project data-category="Academic">
+        <h3 style="font-size:17px;line-height:1.3">IBM Bob 2.0 Hackathon</h3>
+        <p style="font-size:14px;line-height:1.6;color:var(--muted)">A 48-hour hackathon build with team Baddies Research Team on lablab.ai.</p>
+        <p class="tag">lablab.ai</p>
+        <p style="font-size:13px;color:var(--accent);margin-top:auto">Details soon</p>
+      </div>
+    </div>
+  </section>
+</main>
 
-  <script src="js/script.js"></script>
+<div class="footer">
+  <p>© 2026 Liew Yu Yuan</p>
+  <div style="display:flex;gap:20px">
+    <a href="mailto:liewthesavage@gmail.com">Email</a>
+    <a href="https://github.com/Liew2005" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
 </body>
 </html>

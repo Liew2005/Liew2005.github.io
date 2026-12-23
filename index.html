@@ -4,64 +4,79 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Liew Yu Yuan — Portfolio</title>
-  <meta name="description" content="Liew Yu Yuan — CS Student & Freelance Developer. Portfolio of projects and freelance work.">
+  <meta name="description" content="Liew Yu Yuan — CS student, freelance developer, and event photographer/videographer. Portfolio of projects and visual work.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Liew Yu Yuan — Portfolio">
-  <meta property="og:description" content="CS Student & Freelance Developer. Portfolio of projects and freelance work.">
+  <meta property="og:description" content="CS student, freelance developer, and event photographer/videographer.">
   <meta property="og:url" content="https://liew2005.github.io/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Liew Yu Yuan — Portfolio">
-  <meta name="twitter:description" content="CS Student & Freelance Developer. Portfolio of projects and freelance work.">
-  <!-- TODO: add og:image / twitter:image once you have a screenshot or photo (recommended 1200x630px) -->
+  <meta name="twitter:description" content="CS student, freelance developer, and event photographer/videographer.">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <header>
-    <nav class="navbar">
-      <a href="index.html" class="logo">Liew Yu Yuan</a>
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <ul class="nav-links">
-        <li><a href="index.html" aria-current="page">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<div class="nav">
+  <a href="index.html" class="brand">LIEW YU YUAN</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 4H14M2 8H14M2 12H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+  </button>
+  <div class="nav-links" id="navLinks">
+    <a class="navlink-active" href="index.html" aria-current="page">Home</a>
+    <a class="navlink" href="about.html">About</a>
+    <a class="navlink" href="projects.html">Work</a>
+    <a class="navlink" href="visual.html">Photo &amp; Video</a>
+    <a class="navlink" href="contact.html">Contact</a>
+  </div>
+</div>
 
-  <main id="main">
-    <section class="hero">
-      <!--
-        TODO: once you have a photo, save it as assets/avatar.jpg
-        (square, 400x400px+, under ~200KB), then replace the div below with:
-        <div class="avatar"><img src="assets/avatar.jpg" alt="Liew Yu Yuan"></div>
-      -->
-      <div class="avatar avatar-placeholder" aria-hidden="true">LY</div>
-      <h1>Liew Yu Yuan</h1>
-      <p class="tagline">CS Student &amp; Freelance Developer</p>
-      <p class="hero-intro">
-        I build practical software and web solutions — from freelance client
-        sites to data and automation projects. Here's a look at what I've made.
-      </p>
-      <div class="hero-cta">
-        <a href="projects.html" class="btn btn-primary">View Projects</a>
-        <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 Liew Yu Yuan. Built from scratch with HTML, CSS &amp; JS.</p>
-    <div class="socials">
-      <a href="mailto:liewthesavage@gmail.com">Email</a>
-      <a href="https://github.com/Liew2005" target="_blank" rel="noopener">GitHub</a>
+<main id="main">
+  <section class="section" style="align-items:flex-start;max-width:980px;min-height:560px;justify-content:center">
+    <p class="eyebrow">CS Student · Freelance Developer · Visual Work</p>
+    <h1 style="font-size:56px;line-height:1.08;letter-spacing:-0.01em">Liew Yu Yuan</h1>
+    <p style="font-size:19px;color:var(--muted);max-width:620px;line-height:1.5">
+      I build practical software for real businesses, and shoot the events I build it for —
+      from festival ticketing systems to the cameras covering opening night.
+    </p>
+    <div style="display:flex;gap:16px;margin-top:8px;flex-wrap:wrap">
+      <a class="btn btn-primary" href="projects.html">View Work</a>
+      <a class="btn btn-ghost" href="contact.html">Get in Touch</a>
     </div>
-  </footer>
+  </section>
 
-  <script src="js/script.js"></script>
+  <section class="section" style="padding-top:0;gap:28px">
+    <p class="eyebrow">A quick look</p>
+    <div class="grid3">
+      <a class="card" href="projects.html" style="text-decoration:none;display:flex;flex-direction:column;gap:10px">
+        <h3 style="font-size:17px">Borneolink</h3>
+        <p style="font-size:13px;color:var(--muted)">Full-stack car rental platform, built solo end-to-end.</p>
+      </a>
+      <a class="card" href="projects.html" style="text-decoration:none;display:flex;flex-direction:column;gap:10px">
+        <h3 style="font-size:17px">MIFFest</h3>
+        <p style="font-size:13px;color:var(--muted)">Ticketing systems and site work for a 9-day film festival.</p>
+      </a>
+      <a class="card" href="visual.html" style="text-decoration:none;display:flex;flex-direction:column;gap:10px">
+        <h3 style="font-size:17px">Behind the lens</h3>
+        <p style="font-size:13px;color:var(--muted)">Event photography and video work from the same festivals.</p>
+      </a>
+    </div>
+  </section>
+</main>
+
+<div class="footer">
+  <p>© 2026 Liew Yu Yuan</p>
+  <div style="display:flex;gap:20px">
+    <a href="mailto:liewthesavage@gmail.com">Email</a>
+    <a href="https://github.com/Liew2005" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
 </body>
 </html>

@@ -3,88 +3,88 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About — Liew Yu Yuan</title>
-  <meta name="description" content="About Liew Yu Yuan — CS student and freelance developer.">
+  <title>Liew Yu Yuan — About</title>
+  <meta name="description" content="About Liew Yu Yuan — Computer Science student at Asia Pacific University and freelance developer.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
-
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="About — Liew Yu Yuan">
-  <meta property="og:description" content="About Liew Yu Yuan — CS student and freelance developer.">
-  <meta property="og:url" content="https://liew2005.github.io/about.html">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="About — Liew Yu Yuan">
-  <meta name="twitter:description" content="About Liew Yu Yuan — CS student and freelance developer.">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <header>
-    <nav class="navbar">
-      <a href="index.html" class="logo">Liew Yu Yuan</a>
-      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html" aria-current="page">About</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
+<div class="nav">
+  <a href="index.html" class="brand">LIEW YU YUAN</a>
+  <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 4H14M2 8H14M2 12H14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+  </button>
+  <div class="nav-links" id="navLinks">
+    <a class="navlink" href="index.html">Home</a>
+    <a class="navlink-active" href="about.html" aria-current="page">About</a>
+    <a class="navlink" href="projects.html">Work</a>
+    <a class="navlink" href="visual.html">Photo &amp; Video</a>
+    <a class="navlink" href="contact.html">Contact</a>
+  </div>
+</div>
 
-  <main id="main">
-    <section class="page-header">
-      <h1>About Me</h1>
-    </section>
-
-    <section class="about-content">
-      <!-- TODO: personalize further — add your university/year, and anything else that makes this distinctly you -->
-      <p>
-        I'm a Computer Science student with a focus on data analytics, and I
-        work as a freelance developer alongside my studies. My main ongoing
-        client project is <strong>MIFFest</strong>, where I handle the site
-        end-to-end: WordPress theme customization, WooCommerce store setup,
-        and a custom plugin I built to support the event's specific needs.
-      </p>
-      <p>
-        Beyond client work, I like picking up projects that stretch into
-        different parts of the stack rather than staying in one lane —
-        visualizing project schedules with a Gantt/AON tool for a
-        Management Systems Engineering course, working through a data
-        management project in SAS, building a classroom booking app with
-        Flutter and Supabase, and even wiring up an ESP32 to monitor a
-        hydroponics setup.
-      </p>
-      <p>
-        This site is itself part of that same habit: rather than reach for
-        WordPress like I do for client work, I built it by hand with plain
-        HTML, CSS, and JavaScript to actually learn front-end fundamentals,
-        Git, and deployment from the ground up.
-      </p>
-    </section>
-
-    <section class="skills">
-      <h2>Skills</h2>
-      <ul class="skills-list">
-        <!-- TODO: trim/expand this list to match what you actually want to highlight -->
-        <li>HTML / CSS / JavaScript</li>
-        <li>WordPress &amp; WooCommerce</li>
-        <li>Python / SAS (data analysis)</li>
-        <li>Flutter &amp; Supabase</li>
-        <li>Git &amp; GitHub</li>
-        <li>Arduino / ESP32 (IoT basics)</li>
-      </ul>
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 Liew Yu Yuan. Built from scratch with HTML, CSS &amp; JS.</p>
-    <div class="socials">
-      <a href="mailto:liewthesavage@gmail.com">Email</a>
-      <a href="https://github.com/Liew2005" target="_blank" rel="noopener">GitHub</a>
+<main id="main">
+  <section class="section">
+    <div class="grid2" style="align-items:start">
+      <div style="display:flex;flex-direction:column;gap:22px;max-width:560px">
+        <p class="eyebrow">About</p>
+        <h1 style="font-size:36px">A developer who shows up on set too.</h1>
+        <p style="font-size:16px;line-height:1.7;color:var(--muted)">
+          I'm a Computer Science student specialising in Data Analytics at Asia Pacific
+          University, and I work as a freelance developer alongside my studies. My main
+          ongoing client work is with MIFFest, the Malaysian International Film Festival,
+          where I handle the site end-to-end — WordPress theme customisation, WooCommerce
+          ticketing, and a custom plugin built for the event's own needs.
+        </p>
+        <p style="font-size:16px;line-height:1.7;color:var(--muted)">
+          Outside client work I build my own tools — a car rental platform for my family's
+          business, a spending tracker I actually use daily — and pick up a camera at the
+          same events I help run, which is how the developer and photography sides of this
+          site ended up sharing one home.
+        </p>
+        <div style="display:flex;gap:16px;margin-top:8px;flex-wrap:wrap">
+          <a class="btn btn-primary" href="projects.html">See the work</a>
+          <a class="btn btn-ghost" href="contact.html">Get in touch</a>
+        </div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:28px">
+        <div class="card">
+          <p class="tag" style="margin-bottom:10px">Education</p>
+          <p style="font-size:15px;line-height:1.6">BSc (Hons) Computer Science, Data Analytics — Asia Pacific University<br><span style="color:var(--muted)">Diploma in ICT (Data Analytics), APU · 2023–2026</span></p>
+        </div>
+        <div class="card">
+          <p class="tag" style="margin-bottom:10px">Based in</p>
+          <p style="font-size:15px">Kajang / Kuala Lumpur, Malaysia</p>
+        </div>
+        <div class="card">
+          <p class="tag" style="margin-bottom:12px">Tools</p>
+          <div class="chiprow">
+            <span class="chip">WordPress</span>
+            <span class="chip">WooCommerce</span>
+            <span class="chip">React / TypeScript</span>
+            <span class="chip">Cloudflare</span>
+            <span class="chip">Python / SAS</span>
+            <span class="chip">Lightroom</span>
+          </div>
+        </div>
+      </div>
     </div>
-  </footer>
+  </section>
+</main>
 
-  <script src="js/script.js"></script>
+<div class="footer">
+  <p>© 2026 Liew Yu Yuan</p>
+  <div style="display:flex;gap:20px">
+    <a href="mailto:liewthesavage@gmail.com">Email</a>
+    <a href="https://github.com/Liew2005" target="_blank" rel="noopener">GitHub</a>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
 </body>
 </html>
